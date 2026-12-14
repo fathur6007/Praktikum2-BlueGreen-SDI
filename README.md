@@ -4,7 +4,7 @@
 |---|---|
 | Nama | Fathur Rahman |
 | NIM | 2314000027 |
-| Mata kuliah | Software Deployment and Implementation (TI247010) |
+| Mata kuliah | Software Deployment and Implementation |
 | Dosen | Agus Barlianto, M.Kom |
 | Institusi | Fakultas Teknologi Informasi, Perbanas Institute |
 | Pengerjaan | Individu (tugas susulan) |
