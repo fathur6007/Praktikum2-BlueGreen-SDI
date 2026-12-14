@@ -1,0 +1,2 @@
+Business failures: 3 / 10 = 30 %
+Evidence: fee correctness, not HTTP status alone

@@ -1,0 +1,5 @@
+PASS amount= 0 expected= 0 status= 200 fee= 0 slot= blue
+PASS amount= 100000 expected= 1000 status= 200 fee= 1000 slot= blue
+PASS amount= 1000000 expected= 5000 status= 200 fee= 5000 slot= blue
+PASS amount= -1 expected= None status= 400 fee= None slot= blue
+GATE: PASS

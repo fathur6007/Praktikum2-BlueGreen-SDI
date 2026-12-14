@@ -1,0 +1,6 @@
+{
+  "version": "1.0.0",
+  "source_sha256": "1c33c2d36a9d9aaec87587ffacb7d24ead69d6b45e9f35d1b60068d03d1fa1ad",
+  "build_run": "classroom-prebuilt",
+  "note": "Local package; no GitHub CI run claimed"
+}

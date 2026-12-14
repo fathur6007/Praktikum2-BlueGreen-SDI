@@ -1,0 +1,10 @@
+PS ...\Praktikum2-BlueGreen-SDI> py -3 lab.py prepare
+ERROR: Existing artifact differs; restore starter in new folder
+
+PS ...\Praktikum2-BlueGreen-SDI> Get-FileHash .\artifacts\*.zip -Algorithm SHA256 | Format-List Hash, Path
+
+Hash : B2BDF5335D896F85603102346BF858579FBD97DAA85F143B40434E90C3489035
+Path : ...\Praktikum2-BlueGreen-SDI\artifacts\sdi-1.0.0.zip
+
+Hash : DFD15C9E82EBDBB7CF1F02334EA1952AC8974A51A727F4FBF24FFD8914775F54
+Path : ...\Praktikum2-BlueGreen-SDI\artifacts\sdi-1.1.0.zip

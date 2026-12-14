@@ -1,0 +1,2 @@
+Business failures: 0 / 10 = 0 %
+Evidence: fee correctness, not HTTP status alone
