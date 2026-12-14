@@ -7,7 +7,7 @@
 | Mata kuliah | Software Deployment and Implementation |
 | Dosen | Agus Barlianto, M.Kom |
 | Institusi | Fakultas Teknologi Informasi, Perbanas Institute |
-| Pengerjaan | Individu (tugas susulan) |
+| Pengerjaan | Individu |
 
 Repositori ini berisi starter `SDI_Starter_Blue_Green` dari dosen (`lab.py` dan `artifacts/`) beserta
 log bukti hasil praktikum yang dijalankan di laptop Windows (PowerShell, Python 3.14).
